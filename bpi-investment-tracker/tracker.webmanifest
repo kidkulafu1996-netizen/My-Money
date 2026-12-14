@@ -1,0 +1,25 @@
+{
+  "id": "./BPI-Investment-Tracker.html",
+  "start_url": "./BPI-Investment-Tracker.html",
+  "scope": "./",
+  "name": "BPI Investment Tracker",
+  "short_name": "BPI Tracker",
+  "description": "Personal fund portfolio and offline transaction log",
+  "display": "standalone",
+  "background_color": "#f5f2ee",
+  "theme_color": "#701b31",
+  "icons": [
+    {
+      "src": "tracker-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "tracker-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
